@@ -1,9 +1,6 @@
 # Data Structures and Algorithms — Complete Masterclass (Java 21)
 
-Independent Java 21 implementation following the seven-section topic sequence of PacktPublishing's Python reference:
-https://github.com/PacktPublishing/Data-Structures-and-Algorithms-The-Complete-Masterclass
-
-This repository does not copy the original Python source. It reimplements the learning topics in Java.
+Independent Java 21 implementation following the seven-section topic sequence of PacktPublishing's Python reference.
 
 ## Requirements
 - JDK 21
@@ -24,13 +21,18 @@ mvn compile exec:java
 6. Algorithms - Graph Traversal — graph representations, BFS and DFS.
 7. Implementations and Interview Questions — integrated problems and explained solutions.
 
-## Current implementation\n- Section 1: Big O examples, logarithmic halving, best/worst linear-search comparison counts, time/space guide and JUnit tests.\n- Section 2: Array insertion, deletion, in-place reversal, maximum lookup and right rotation, with JUnit tests.\n\n## Learning format
+## Current implementation
+- Section 1: Big O examples, logarithmic halving, best/worst linear-search comparison counts, time/space guide and JUnit tests.
+- Section 2: Array insertion, deletion, in-place reversal, maximum lookup and right rotation, with JUnit tests.
+- Section 2: Dynamic Array backed by `int[]`, doubling growth, quarter-full shrinking, complete operations, bilingual guide and JUnit tests.
+
+## Learning format
 Each topic will contain English + Hindi explanations, Java implementations from scratch where appropriate, dry runs, complexity analysis, edge cases, JUnit 5 tests and interview exercises.
 
 ## Progress
 - [x] Maven project configured for Java 21
 - [x] Section 1: Big O Notation — implementation and learning guide committed; CI validation pending
-- [ ] Section 2: Data Structures
+- [x] Section 2: Data Structures — arrays and dynamic array completed; linked lists next
 - [ ] Section 3: Searching
 - [ ] Section 4: Sorting
 - [ ] Section 5: Tree Traversal

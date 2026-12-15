@@ -2,6 +2,7 @@ package com.dsa;
 
 import com.dsa.bigo.ComplexityExamples;
 import com.dsa.datastructures.arrays.ArrayOperations;
+import com.dsa.datastructures.arrays.DynamicArray;
 import java.util.Arrays;
 
 /** Entry point for the DSA Java masterclass. */
@@ -15,6 +16,7 @@ public final class Main {
 
         ComplexityExamples.printDemonstration();
         printArrayDemonstration();
+        printDynamicArrayDemonstration();
     }
 
     private static void printArrayDemonstration() {
@@ -35,5 +37,19 @@ public final class Main {
         System.out.println("Rotate right by 1: " + Arrays.toString(working));
         System.out.println("Maximum: " + ArrayOperations.findMaximum(original));
         System.out.println("Original remains unchanged: " + Arrays.toString(original));
+    }
+
+    private static void printDynamicArrayDemonstration() {
+        DynamicArray numbers = new DynamicArray();
+        numbers.add(10);
+        numbers.add(20);
+        numbers.add(40);
+        numbers.insert(2, 30);
+        System.out.println();
+        System.out.println("SECTION 2: DYNAMIC ARRAY");
+        System.out.println("Values: " + Arrays.toString(numbers.toArray()));
+        System.out.println("Size/capacity: " + numbers.size() + "/" + numbers.capacity());
+        numbers.removeValue(20);
+        System.out.println("After removing 20: " + Arrays.toString(numbers.toArray()));
     }
 }
