@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import org.junit.jupiter.api.Test;
 
 class ComplexityExamplesTest {
+
     @Test
     void getsFirstElement() {
         assertEquals(10, ComplexityExamples.getFirstElement(new int[]{10, 20, 30}));
@@ -39,10 +40,34 @@ class ComplexityExamplesTest {
     }
 
     @Test
+    void linearSearchComparisonCountShowsBestAndWorstCases() {
+        int[] values = {4, 8, 12, 16, 20};
+        assertEquals(1, ComplexityExamples.linearSearchComparisons(values, 4));
+        assertEquals(3, ComplexityExamples.linearSearchComparisons(values, 12));
+        assertEquals(5, ComplexityExamples.linearSearchComparisons(values, 99));
+        assertEquals(0, ComplexityExamples.linearSearchComparisons(new int[]{}, 99));
+    }
+
+    @Test
     void countsOrderedPairs() {
         assertEquals(0L, ComplexityExamples.countOrderedPairs(new int[]{}));
         assertEquals(2L, ComplexityExamples.countOrderedPairs(new int[]{1, 2}));
         assertEquals(12L, ComplexityExamples.countOrderedPairs(new int[]{1, 2, 3, 4}));
+    }
+
+    @Test
+    void countsLogarithmicHalvingSteps() {
+        assertEquals(0, ComplexityExamples.countHalvingSteps(0));
+        assertEquals(1, ComplexityExamples.countHalvingSteps(1));
+        assertEquals(3, ComplexityExamples.countHalvingSteps(7));
+        assertEquals(4, ComplexityExamples.countHalvingSteps(8));
+        assertEquals(6, ComplexityExamples.countHalvingSteps(32));
+    }
+
+    @Test
+    void rejectsNegativeNumberForHalving() {
+        assertThrows(IllegalArgumentException.class,
+                () -> ComplexityExamples.countHalvingSteps(-1));
     }
 
     @Test
@@ -60,5 +85,18 @@ class ComplexityExamplesTest {
                 () -> ComplexityExamples.copyArray(null));
         assertThrows(IllegalArgumentException.class,
                 () -> ComplexityExamples.countOrderedPairs(null));
+    }
+
+    @Test
+    void createsSequenceUsingLinearTimeAndSpace() {
+        assertArrayEquals(new int[]{}, ComplexityExamples.createSequence(0));
+        assertArrayEquals(new int[]{0, 1, 2, 3},
+                ComplexityExamples.createSequence(4));
+    }
+
+    @Test
+    void rejectsNegativeSequenceSize() {
+        assertThrows(IllegalArgumentException.class,
+                () -> ComplexityExamples.createSequence(-1));
     }
 }
