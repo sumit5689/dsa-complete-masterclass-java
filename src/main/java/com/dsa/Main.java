@@ -10,6 +10,7 @@ import com.dsa.datastructures.stack.IntStack;
 import com.dsa.datastructures.queue.IntQueue;
 import com.dsa.datastructures.hashtable.IntHashTable;
 import com.dsa.datastructures.trees.BinarySearchTree;
+import com.dsa.interview.InterviewProblems;
 import java.util.Arrays;
 
 /** Entry point for the DSA Java masterclass. */
@@ -26,6 +27,7 @@ public final class Main {
         printDynamicArrayDemonstration();
         printLinkedListDemonstration();
         printRemainingDataStructures();
+        printInterviewDemonstration();
     }
 
     private static void printArrayDemonstration() {
@@ -85,5 +87,13 @@ public final class Main {
         System.out.println("Doubly: " + Arrays.toString(doubly.toArray()) + ", Circular: " + Arrays.toString(circular.toArray()));
         System.out.println("Stack pop: " + stack.pop() + ", Queue poll: " + queue.poll());
         System.out.println("Hash key 1: " + table.get(1) + ", BST in-order: " + tree.inOrder());
+    }
+
+    private static void printInterviewDemonstration() {
+        System.out.println();
+        System.out.println("INTERVIEW PRACTICE");
+        System.out.println("Two Sum indices: " + Arrays.toString(InterviewProblems.twoSum(new int[] {2, 7, 11, 15}, 9)));
+        System.out.println("Balanced brackets: " + InterviewProblems.isBalanced("{[()]}"));
+        System.out.println("Maximum subarray sum: " + InterviewProblems.maxSubarraySum(new int[] {-2, 1, -3, 4, -1, 2, 1, -5, 4}));
     }
 }

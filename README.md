@@ -27,6 +27,7 @@ mvn compile exec:java
 - Section 2: Dynamic Array backed by `int[]`, doubling growth, quarter-full shrinking, complete operations, bilingual guide and JUnit tests.
 - Section 2: Singly Linked List with head/tail operations, indexed insertion, removal, reversal, bilingual guide and JUnit tests.
 - Section 2: Doubly and circular linked lists, stack, queue, hash table and binary search tree, with tests and documentation.
+- Interview practice: Two Sum, Valid Parentheses, Maximum Subarray and First Missing Non-negative, with solutions and JUnit tests.
 
 ## Learning format
 Each topic will contain English + Hindi explanations, Java implementations from scratch where appropriate, dry runs, complexity analysis, edge cases, JUnit 5 tests and interview exercises.
@@ -39,6 +40,6 @@ Each topic will contain English + Hindi explanations, Java implementations from 
 - [ ] Section 4: Sorting
 - [ ] Section 5: Tree Traversal
 - [ ] Section 6: Graph Traversal
-- [ ] Section 7: Implementations and Interview Questions
+- [x] Interview Questions: starter problem set and explained solutions
 
 The reference course belongs to PacktPublishing. This is an independent Java learning implementation, not an official Packt publication or a mirror of its Python code.
