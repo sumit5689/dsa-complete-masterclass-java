@@ -1,0 +1,3 @@
+package com.dsa.datastructures.heap;
+import java.util.ArrayList;
+public final class MinHeap { private final ArrayList<Integer> a=new ArrayList<>(); public void add(int v){a.add(v);up(a.size()-1);} public int peek(){if(a.isEmpty())throw new java.util.NoSuchElementException();return a.get(0);} public int poll(){int v=peek(),last=a.remove(a.size()-1);if(!a.isEmpty()){a.set(0,last);down(0);}return v;} public int size(){return a.size();} private void up(int i){while(i>0){int p=(i-1)/2;if(a.get(p)<=a.get(i))break;swap(p,i);i=p;}} private void down(int i){while(true){int l=i*2+1,r=l+1,b=i;if(l<a.size()&&a.get(l)<a.get(b))b=l;if(r<a.size()&&a.get(r)<a.get(b))b=r;if(b==i)break;swap(i,b);i=b;}} private void swap(int i,int j){int v=a.get(i);a.set(i,a.get(j));a.set(j,v);}}

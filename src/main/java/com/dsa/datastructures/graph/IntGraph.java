@@ -1,0 +1,3 @@
+package com.dsa.datastructures.graph;
+import java.util.*;
+public final class IntGraph {private final List<List<Integer>> edges;public IntGraph(int n){edges=new ArrayList<>();for(int i=0;i<n;i++)edges.add(new ArrayList<>());}public void addEdge(int a,int b){edges.get(a).add(b);edges.get(b).add(a);}public List<Integer> bfs(int start){List<Integer> out=new ArrayList<>();boolean[] seen=new boolean[edges.size()];ArrayDeque<Integer> q=new ArrayDeque<>();q.add(start);seen[start]=true;while(!q.isEmpty()){int v=q.remove();out.add(v);for(int n:edges.get(v))if(!seen[n]){seen[n]=true;q.add(n);}}return out;}public int size(){return edges.size();}}
