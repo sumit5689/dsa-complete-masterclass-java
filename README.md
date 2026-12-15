@@ -29,7 +29,7 @@ Each topic will contain English + Hindi explanations, Java implementations from 
 
 ## Progress
 - [x] Maven project configured for Java 21
-- [ ] Section 1: Big O Notation (in progress)
+- [x] Section 1: Big O Notation — implementation and learning guide committed; CI validation pending
 - [ ] Section 2: Data Structures
 - [ ] Section 3: Searching
 - [ ] Section 4: Sorting
