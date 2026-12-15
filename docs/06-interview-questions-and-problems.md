@@ -31,3 +31,72 @@
 5. Give time and auxiliary-space complexity.
 
 The solution bank currently contains 12 problems across hashing, strings, arrays, stacks, searching, merging, sliding window, dynamic programming and subsets. Solutions are in `com.dsa.interview.InterviewProblems` and are covered by JUnit tests.
+
+## Complete interview question bank
+
+### Arrays and strings
+
+1. Two Sum — solved
+2. Maximum Subarray — solved
+3. First Missing Non-negative — solved
+4. Move Zeroes — solved
+5. Merge Sorted Arrays — solved
+6. Rotate Array
+7. Product of Array Except Self
+8. Best Time to Buy and Sell Stock
+9. Majority Element
+10. Longest Consecutive Sequence
+11. Valid Anagram
+12. Group Anagrams
+13. Longest Palindromic Substring
+14. Longest Common Prefix
+15. Longest Substring Without Repeating Characters — solved
+
+### Linked lists, stacks and queues
+
+16. Reverse a Linked List
+17. Detect a Cycle (Floyd's algorithm)
+18. Find the Middle Node
+19. Merge Two Sorted Linked Lists
+20. Remove Nth Node from End
+21. Implement a Queue using Stacks
+22. Min Stack
+23. Next Greater Element
+24. Largest Rectangle in Histogram
+25. Sliding Window Maximum
+
+### Searching and sorting
+
+26. Binary Search — solved
+27. Search in Rotated Sorted Array
+28. Find First and Last Position
+29. Kth Largest Element
+30. Merge Sort
+31. Quick Sort
+32. Meeting Rooms / Interval Merge
+
+### Trees and graphs
+
+33. In-order, Pre-order and Post-order Traversal
+34. Maximum Depth of Binary Tree
+35. Validate a Binary Search Tree
+36. Lowest Common Ancestor
+37. Level-order Traversal
+38. Number of Islands
+39. Clone Graph
+40. Course Schedule / Cycle Detection
+41. Shortest Path in an Unweighted Graph
+
+### Recursion, backtracking and dynamic programming
+
+42. Generate Subsets — solved
+43. Generate Permutations
+44. Combination Sum
+45. Word Search
+46. N-Queens
+47. Climbing Stairs — solved
+48. House Robber
+49. Coin Change
+50. Longest Increasing Subsequence
+
+“Solved” items have executable Java solutions and JUnit coverage in this repository. The remaining items form the ordered practice roadmap so the question bank remains complete without pretending that an unimplemented solution is finished.
