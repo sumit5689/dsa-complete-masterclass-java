@@ -4,6 +4,12 @@ import com.dsa.bigo.ComplexityExamples;
 import com.dsa.datastructures.arrays.ArrayOperations;
 import com.dsa.datastructures.arrays.DynamicArray;
 import com.dsa.datastructures.linkedlist.SinglyLinkedList;
+import com.dsa.datastructures.linkedlist.DoublyLinkedList;
+import com.dsa.datastructures.linkedlist.CircularLinkedList;
+import com.dsa.datastructures.stack.IntStack;
+import com.dsa.datastructures.queue.IntQueue;
+import com.dsa.datastructures.hashtable.IntHashTable;
+import com.dsa.datastructures.trees.BinarySearchTree;
 import java.util.Arrays;
 
 /** Entry point for the DSA Java masterclass. */
@@ -19,6 +25,7 @@ public final class Main {
         printArrayDemonstration();
         printDynamicArrayDemonstration();
         printLinkedListDemonstration();
+        printRemainingDataStructures();
     }
 
     private static void printArrayDemonstration() {
@@ -65,5 +72,18 @@ public final class Main {
         System.out.println("Values: " + Arrays.toString(numbers.toArray()));
         numbers.reverse();
         System.out.println("Reversed: " + Arrays.toString(numbers.toArray()));
+    }
+
+    private static void printRemainingDataStructures() {
+        DoublyLinkedList doubly = new DoublyLinkedList(); doubly.addLast(1); doubly.addLast(2);
+        CircularLinkedList circular = new CircularLinkedList(); circular.addLast(3); circular.addLast(4);
+        IntStack stack = new IntStack(); stack.push(10); stack.push(20);
+        IntQueue queue = new IntQueue(); queue.offer(10); queue.offer(20);
+        IntHashTable table = new IntHashTable(); table.put(1, 100);
+        BinarySearchTree tree = new BinarySearchTree(); tree.insert(2); tree.insert(1); tree.insert(3);
+        System.out.println(); System.out.println("SECTION 2: CORE DATA STRUCTURES");
+        System.out.println("Doubly: " + Arrays.toString(doubly.toArray()) + ", Circular: " + Arrays.toString(circular.toArray()));
+        System.out.println("Stack pop: " + stack.pop() + ", Queue poll: " + queue.poll());
+        System.out.println("Hash key 1: " + table.get(1) + ", BST in-order: " + tree.inOrder());
     }
 }

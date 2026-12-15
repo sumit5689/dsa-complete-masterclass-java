@@ -26,6 +26,7 @@ mvn compile exec:java
 - Section 2: Array insertion, deletion, in-place reversal, maximum lookup and right rotation, with JUnit tests.
 - Section 2: Dynamic Array backed by `int[]`, doubling growth, quarter-full shrinking, complete operations, bilingual guide and JUnit tests.
 - Section 2: Singly Linked List with head/tail operations, indexed insertion, removal, reversal, bilingual guide and JUnit tests.
+- Section 2: Doubly and circular linked lists, stack, queue, hash table and binary search tree, with tests and documentation.
 
 ## Learning format
 Each topic will contain English + Hindi explanations, Java implementations from scratch where appropriate, dry runs, complexity analysis, edge cases, JUnit 5 tests and interview exercises.
@@ -33,7 +34,7 @@ Each topic will contain English + Hindi explanations, Java implementations from 
 ## Progress
 - [x] Maven project configured for Java 21
 - [x] Section 1: Big O Notation — implementation and learning guide committed; CI validation pending
-- [x] Section 2: Data Structures — arrays, dynamic array and singly linked list completed; doubly linked list next
+- [x] Section 2: Data Structures — arrays, linked lists, stack, queue, hash table and tree completed
 - [ ] Section 3: Searching
 - [ ] Section 4: Sorting
 - [ ] Section 5: Tree Traversal
