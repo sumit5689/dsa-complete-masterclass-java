@@ -3,6 +3,7 @@ package com.dsa;
 import com.dsa.bigo.ComplexityExamples;
 import com.dsa.datastructures.arrays.ArrayOperations;
 import com.dsa.datastructures.arrays.DynamicArray;
+import com.dsa.datastructures.linkedlist.SinglyLinkedList;
 import java.util.Arrays;
 
 /** Entry point for the DSA Java masterclass. */
@@ -17,6 +18,7 @@ public final class Main {
         ComplexityExamples.printDemonstration();
         printArrayDemonstration();
         printDynamicArrayDemonstration();
+        printLinkedListDemonstration();
     }
 
     private static void printArrayDemonstration() {
@@ -51,5 +53,17 @@ public final class Main {
         System.out.println("Size/capacity: " + numbers.size() + "/" + numbers.capacity());
         numbers.removeValue(20);
         System.out.println("After removing 20: " + Arrays.toString(numbers.toArray()));
+    }
+
+    private static void printLinkedListDemonstration() {
+        SinglyLinkedList numbers = new SinglyLinkedList();
+        numbers.addLast(10);
+        numbers.addLast(30);
+        numbers.insert(1, 20);
+        System.out.println();
+        System.out.println("SECTION 2: SINGLY LINKED LIST");
+        System.out.println("Values: " + Arrays.toString(numbers.toArray()));
+        numbers.reverse();
+        System.out.println("Reversed: " + Arrays.toString(numbers.toArray()));
     }
 }
