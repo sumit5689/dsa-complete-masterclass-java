@@ -1,0 +1,40 @@
+# Data Structures and Algorithms — Complete Masterclass (Java 21)
+
+Independent Java 21 implementation following the seven-section topic sequence of PacktPublishing's Python reference:
+https://github.com/PacktPublishing/Data-Structures-and-Algorithms-The-Complete-Masterclass
+
+This repository does not copy the original Python source. It reimplements the learning topics in Java.
+
+## Requirements
+- JDK 21
+- Maven 3.9+
+
+## Run
+```bash
+mvn clean test
+mvn compile exec:java
+```
+
+## Course roadmap
+1. Big O Notation — time and space complexity.
+2. Data Structures — arrays, linked lists, stacks, queues, hash tables, trees.
+3. Algorithms - Searching — linear and binary search.
+4. Algorithms - Sorting — bubble, selection, insertion, merge and quick sort.
+5. Algorithms - Tree Traversal — binary trees, BST, BFS and DFS.
+6. Algorithms - Graph Traversal — graph representations, BFS and DFS.
+7. Implementations and Interview Questions — integrated problems and explained solutions.
+
+## Learning format
+Each topic will contain English + Hindi explanations, Java implementations from scratch where appropriate, dry runs, complexity analysis, edge cases, JUnit 5 tests and interview exercises.
+
+## Progress
+- [x] Maven project configured for Java 21
+- [ ] Section 1: Big O Notation (in progress)
+- [ ] Section 2: Data Structures
+- [ ] Section 3: Searching
+- [ ] Section 4: Sorting
+- [ ] Section 5: Tree Traversal
+- [ ] Section 6: Graph Traversal
+- [ ] Section 7: Implementations and Interview Questions
+
+The reference course belongs to PacktPublishing. This is an independent Java learning implementation, not an official Packt publication or a mirror of its Python code.
