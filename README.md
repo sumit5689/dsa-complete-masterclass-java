@@ -39,6 +39,7 @@ Each topic will contain English + Hindi explanations, Java implementations from 
 - [x] Section 2: Advanced Data Structures — heap, trie, AVL tree, graph, union-find and deque completed
 - [x] Section 2: Final extensions — max heap, graph DFS, trie deletion and custom hash table completed
 - [ ] Section 3: Searching
+- [x] Section 3: Searching — linear, binary, occurrence and rotated-array search completed
 - [ ] Section 4: Sorting
 - [ ] Section 5: Tree Traversal
 - [ ] Section 6: Graph Traversal
