@@ -24,7 +24,7 @@ mvn compile exec:java
 6. Algorithms - Graph Traversal — graph representations, BFS and DFS.
 7. Implementations and Interview Questions — integrated problems and explained solutions.
 
-## Learning format
+## Current implementation\n- Section 1: Big O examples, logarithmic halving, best/worst linear-search comparison counts, time/space guide and JUnit tests.\n- Section 2: Array insertion, deletion, in-place reversal, maximum lookup and right rotation, with JUnit tests.\n\n## Learning format
 Each topic will contain English + Hindi explanations, Java implementations from scratch where appropriate, dry runs, complexity analysis, edge cases, JUnit 5 tests and interview exercises.
 
 ## Progress
