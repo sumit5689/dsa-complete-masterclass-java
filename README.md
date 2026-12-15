@@ -37,6 +37,7 @@ Each topic will contain English + Hindi explanations, Java implementations from 
 - [x] Section 1: Big O Notation — implementation and learning guide committed; CI validation pending
 - [x] Section 2: Data Structures — arrays, linked lists, stack, queue, hash table and tree completed
 - [x] Section 2: Advanced Data Structures — heap, trie, AVL tree, graph, union-find and deque completed
+- [x] Section 2: Final extensions — max heap, graph DFS, trie deletion and custom hash table completed
 - [ ] Section 3: Searching
 - [ ] Section 4: Sorting
 - [ ] Section 5: Tree Traversal
